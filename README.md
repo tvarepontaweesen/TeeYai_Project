@@ -4,7 +4,7 @@ A comprehensive Database Management System and process modeling project designed
 
 ---
 
-## 🎯 Project Objectives & Impact
+##  Project Objectives
 
 * Streamline restaurant workflows across **10 external entities** and **18 core processes**, reducing manual tracking errors.
 * Ensure data integrity and structured storage for orders, billing, staff operations, and supplier procurement.
@@ -12,7 +12,7 @@ A comprehensive Database Management System and process modeling project designed
 
 ---
 
-## 🛠️ Key Deliverables
+##  Key Deliverables
 
 * **Process Modeling:** Data Flow Diagrams (**DFD Levels 0–2**) created with **Microsoft Visio** covering end-to-end restaurant operations.
 * **Database Design:** **18-table** relational database schema with complete Data Dictionary and relationship mapping.
@@ -21,7 +21,7 @@ A comprehensive Database Management System and process modeling project designed
 
 ---
 
-## 🧰 Tools & Technologies
+##  Tools 
 
 * **Database:** Microsoft SQL Server, DDL (`CREATE TABLE`, `PRIMARY KEY`, `IDENTITY`)
 * **Analysis & Modeling:** Microsoft Visio (DFD Levels 0–2)
@@ -29,7 +29,7 @@ A comprehensive Database Management System and process modeling project designed
 
 ---
 
-## 📂 Repository Contents
+##  Repository Contents
 
 * `Report_TeeYai.docx` — Full project report including DFD Levels 0–2, ERD, and Data Dictionary
 * `System_Diagrams.pdf` — High-resolution DFD and relational diagrams
