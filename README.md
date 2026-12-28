@@ -23,4 +23,5 @@ A comprehensive Database Management System and process modeling project designed
 ##  Repository Contents
 
 * `Report_TeeYai.docx` — Full project report including DFD Levels 0–2, ERD, and Data Dictionary
+* `MyTeeYaiDB.sql` — SQL Server DDL scripts for creating the 18-table database schema
 * `System_Diagrams.pdf` — High-resolution DFD and relational diagrams
