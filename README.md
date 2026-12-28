@@ -12,15 +12,6 @@ A comprehensive Database Management System and process modeling project designed
 
 ---
 
-##  Key Deliverables
-
-* **Process Modeling:** Data Flow Diagrams (**DFD Levels 0–2**) created with **Microsoft Visio** covering end-to-end restaurant operations.
-* **Database Design:** **18-table** relational database schema with complete Data Dictionary and relationship mapping.
-* **Database Implementation:** Production database (**MyTeeYaiDB**) deployed on **SQL Server** using DDL (`CREATE TABLE`) statements with `PRIMARY KEY` and `IDENTITY` constraints.
-* **UI Workflows:** Comprehensive workflow documentation aligning database operations with day-to-day restaurant staff tasks.
-
----
-
 ##  Tools 
 
 * **Database:** Microsoft SQL Server, DDL (`CREATE TABLE`, `PRIMARY KEY`, `IDENTITY`)
